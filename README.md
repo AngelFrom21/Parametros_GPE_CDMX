@@ -20,3 +20,11 @@ Para más detalles se puede consultar el análisis completo, con visualización 
 ## Consideraciones
 
 Aunque el código adjunto en GPE_CDMX esta localizado solo para la ciudad de México es posible editarlo para cualquier entidad del país, incluso para el país completo, si es de su interés puede descargar el repositorio y realizar sus propias explraciones, el archivo contiene todas las funciones para realizar un análisis exploratorio completo, unicamente reuiere que se proporcione el nombre de la entidad, en caso de no proporcionarla el análisis se realizara sobre todo el territorio nacional.
+
+## Tecnologias empleadas
+
++ Pandas
++ Numpy
++ Matplotlib.pyploy
++ Matplotlib.tick
++ Funciones personalizadas
