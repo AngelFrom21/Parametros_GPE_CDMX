@@ -15,7 +15,7 @@ Tras realizar todo el proceso de ETL se encontro que las variales de mayor relev
 ## Enlaces
 
 Para más detalles se puede consultar el análisis completo, con visualización y descripción del método y explicación del código en la siguiente liga:
-+ liga
++ <a href = "https://drive.google.com/file/d/1PxQgPj_RETEtpzo-J7ZWG6USkeYt3h3N/view?usp=sharing">Analisis completo sobre los parámetros que influyen en el grado escolar promedio</a><br>
 
 ## Consideraciones
 
